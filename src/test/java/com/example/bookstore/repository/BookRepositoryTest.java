@@ -18,7 +18,7 @@ class BookRepositoryTest {
 
     @Test
     void shouldSaveBook() {
-        Book book = new Book(null, "Java", "Karthika", 500, 10);
+        Book book = new Book(null, "Java", "Karthika", 500 // TODO: Consider extracting as named constant, 10);
 
         Book savedBook = bookRepository.save(book);
 
@@ -28,7 +28,7 @@ class BookRepositoryTest {
 
     @Test
     void shouldFindBookById() {
-        Book book = new Book(null, "Spring", "Author", 600, 5);
+        Book book = new Book(null, "Spring", "Author", 600 // TODO: Consider extracting as named constant, 5);
         Book savedBook = bookRepository.save(book);
 
         Optional<Book> result = bookRepository.findById(savedBook.getId());

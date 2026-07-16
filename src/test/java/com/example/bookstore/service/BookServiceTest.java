@@ -25,7 +25,7 @@ class BookServiceTest {
 
     @Test
     void shouldAddBook() {
-        Book book = new Book(null, "Java", "Karthika", 500, 10);
+        Book book = new Book(null, "Java", "Karthika", 500 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant, 10);
         Book savedBook = new Book(1L, "Java", "Karthika", 500, 10);
 
         when(bookRepository.save(book)).thenReturn(savedBook);
